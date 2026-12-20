@@ -73,7 +73,7 @@ html[data-theme="dark"] .a4-notes{background:rgba(20,28,40,.72)}
 }
 /* правки после проверки */
 .hw .ch{white-space:pre}
-html .sec-hero .hero-cta .btn-glass.btn-book,html .sec-hero .hero-cta .btn-glass.btn-book:hover{background:rgba(0,184,13,.95)!important;color:#fff!important;border-color:transparent!important}
+html .sec-hero .hero-cta .btn-glass.btn-book,html .sec-hero .hero-cta .btn-glass.btn-book:hover{background:rgba(0,138,10,.97)!important;color:#fff!important;border-color:transparent!important}
 .a4-bl .addr-link{justify-self:start}
 .a4-g,.a4-b,.a4-contacts .mapbox{background:rgba(255,255,255,.92)!important}
 html[data-theme="dark"] .a4-g,html[data-theme="dark"] .a4-b,html[data-theme="dark"] .a4-contacts .mapbox{background:rgba(23,32,44,.92)!important}
@@ -166,7 +166,7 @@ html[data-theme="dark"] .vls-lbl{fill:rgba(220,236,246,.5)}
 html[data-theme="dark"] .vls-wave{stroke:rgba(255,255,255,.2)}
 .sec:not(.active) .a4bg *{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.a4bg *{animation:none!important}}
-html .sec-hero .hero-cta .btn-glass.btn-book,html .sec-hero .hero-cta .btn-glass.btn-book:hover{background:rgba(0,184,13,.95)!important;color:#fff!important;border-color:transparent!important}
+html .sec-hero .hero-cta .btn-glass.btn-book,html .sec-hero .hero-cta .btn-glass.btn-book:hover{background:rgba(0,138,10,.97)!important;color:#fff!important;border-color:transparent!important}
 @media (max-width:767px){
   .vl-contacts .a4-mail{display:none}
   .vl-contacts .map-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
